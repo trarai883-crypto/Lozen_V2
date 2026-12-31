@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "lozen",
+  "version": "1.0.0",
+  "name": "Lozen",
+  "description": "Lozen client with FPS Boost.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.lozen.LozenClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
